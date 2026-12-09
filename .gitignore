@@ -1,0 +1,6 @@
+/dist/
+/.openai/
+/Semana-Leve.html
+/Almoco-Resolvido-170.html
+*.zip
+__pycache__/

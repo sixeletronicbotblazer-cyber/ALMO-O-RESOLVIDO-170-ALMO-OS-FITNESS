@@ -1,0 +1,1 @@
+Fonte principal: index.html na raiz. Edite ali a copy, o CSS e as constantes de checkout. Execute python tools/build.py para obter dist e o HTML autônomo. Os arquivos de imagem originais estão registrados em pagina-de-vendas/06-manifesto-visual.md. Não existe processo Node ou build obrigatório para publicação.
