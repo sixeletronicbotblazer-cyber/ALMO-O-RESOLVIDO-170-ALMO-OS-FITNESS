@@ -13,3 +13,6 @@ As capas dos bônus são mockups conceituais de materiais em finalização, não
 
 
 Revisão: Hero agora usa capa plana assets/capa.webp, sem dispositivos. Oferta recebe assets/oferta-dispositivos.webp, composição gerada exec-fcc3bd39-c07b-4cef-8dc8-7043f1671d32.png, kit de cinco capas com tablet à esquerda e iPhone à direita mostrando páginas internas. Coleção anterior preservada nos bônus; cena de uso preservada no mecanismo.
+
+
+Revisão da Hero: assets/hero-cozinha.webp, cena culinária realista gerada a partir das capas e das três páginas aprovadas; pessoa ilustrativa preparando prato, tablet e duas folhas abertas. Retiradas a coleção geral dos bônus e a foto de estúdio do mecanismo para reduzir repetição; arquivos preservados. Kit com dispositivos permanece na oferta.

@@ -1,5 +1,5 @@
-# Direção autorizada
+# Direção atual
 Nome: Semana Leve.
-Headline: Quer emagrecer, mas na correria acaba comendo qualquer coisa?
-Sub: Abra uma receita, confira os ingredientes e siga o preparo. São 170 opções para comer melhor sem perder o sabor. No completo, cardápios e listas ajudam a deixar a semana encaminhada.
-A direção foi escolhida pelo usuário, que autorizou execução e publicação sem nova rodada de seleção.
+Headline: Quer emagrecer / e vive na correria?
+Sub: Troque o improviso por 170 receitas com ingredientes ilustrados e preparo passo a passo. Escolha o prato de hoje; no Completo, use os quatro bônus para planejar os próximos dias.
+Revisão autorizada pelo usuário para leitura responsiva e tangibilidade na primeira dobra. Dois grupos semânticos no título, cena realista com tablet e páginas abertas.

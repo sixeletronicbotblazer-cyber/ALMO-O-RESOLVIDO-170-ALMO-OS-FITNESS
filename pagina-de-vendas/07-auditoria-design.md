@@ -17,3 +17,5 @@ Reformulação autorizada: nome, paleta, mockups e copy. Estrutura HTML estátic
 
 
 Revisão de composição: Hero com capa plana, kit com tablet e iPhone junto à oferta, páginas internas nos dispositivos e amostras preservadas. Testado em 320/390px: sem overflow; avisos cabem no viewport, condição especial destacada, fechar interrompe sequência, oferta oculta avisos. JavaScript de ambos os scripts passa em node --check. As 20 mensagens são fatos sobre o produto e não compras inventadas.
+
+Revisão atual: Hero substituída por cena realista com tablet, folhas e pessoa finalizando prato. Headline em dois grupos completos e responsivos. Títulos encurtados e argumentos repetidos reduzidos, preservados termos comerciais necessários. Conferidos 320/390/768px no navegador, com ausência de overflow nos títulos, parágrafos, CTAs e FAQ visíveis. Páginas internas sem alterações e dois scripts com sintaxe validada. Sem novos dados clínicos, promessas de peso ou mudanças nos pagamentos.
