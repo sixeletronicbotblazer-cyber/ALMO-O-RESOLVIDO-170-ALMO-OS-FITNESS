@@ -1,5 +1,5 @@
 # Direção atual
-Nome: Semana Leve.
-Headline: Quer emagrecer / e vive na correria?
-Sub: Troque o improviso por 170 receitas com ingredientes ilustrados e preparo passo a passo. Escolha o prato de hoje; no Completo, use os quatro bônus para planejar os próximos dias.
-Revisão autorizada pelo usuário para leitura responsiva e tangibilidade na primeira dobra. Dois grupos semânticos no título, cena realista com tablet e páginas abertas.
+Eyebrow: SEMANA LEVE • 170 ALMOÇOS FITNESS.
+Headline: Quer emagrecer neste verão e vive na correria? Resolva o almoço antes da fome.
+Sub: 170 almoços fitness com ingredientes ilustrados e preparo passo a passo. Escolha pelo que já tem na geladeira e acompanhe as etapas. No Completo, os materiais de apoio ajudam a deixar a semana encaminhada.
+Texto deriva da versão A enviada e aprovada pelo usuário nesta revisão. Preço permanece nos planos conforme preferência anterior. Não se usa preço do arquivo dividido por receita como se fosse custo de refeição.

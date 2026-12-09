@@ -19,3 +19,6 @@ Revisão da Hero: assets/hero-cozinha.webp, cena culinária realista gerada a pa
 
 
 Revisão simplificada: Hero usa assets/hero-ipad-cozinha.webp, geração exec-999cd6f3-69f7-4934-92a9-a013089fd491.png a partir da foto de cozinha do usuário e página de Macarrão de uma panela. Um único iPad, tábua com ingredientes e panela no preparo; sem livros, folhas ou pratos servidos. Cena em largura total da coluna, bordas retas sem moldura, degradê de máscara nas extremidades superior/inferior para integração ao fundo. Oferta também sem moldura externa em torno da composição.
+
+
+Bônus surpresa: assets/bonus-plano-1500.webp, gerado exec-45b40ace-8481-42d2-b0f7-5eb8a6c26f36.png. Mockup conceitual de iPad com apresentação de plano de 1.500 kcal, não reprodução do PDF verdadeiro. Imagem contém identificação PRÉVIA ILUSTRATIVA; não contém paciente, prescrição, alimentos, macros, assinatura ou profissional fictício. Encaixe de até 310px, 4:3, dentro de papel rústico bege e terracota que contrasta com a paleta verde.

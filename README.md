@@ -13,3 +13,6 @@ Edite diretamente index.html. Execute python tools/build.py para gerar dist e Se
 
 ## Integridade
 As três amostras de receitas originais foram preservadas. Novo público: objetivo de emagrecimento e rotina corrida, com públicos secundários 60+ e pessoas que fizeram bariátrica. Não se apresenta o material como dieta bariátrica, protocolo pós-operatório ou resultado de perda de peso garantido. Catálogo de 170 receitas e bônus ainda precisam ser concluídos; checkout não conectado.
+
+## Bônus extra
+O Completo e o upgrade incluem também um plano alimentar geral de 1.500 kcal declarado pelo produtor como elaborado por nutricionista. A apresentação é ilustrativa; o PDF real ainda deve ser conectado à entrega pelo produtor. Não é prescrição individual nem protocolo bariátrico.
