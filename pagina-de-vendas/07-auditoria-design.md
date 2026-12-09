@@ -14,3 +14,6 @@ Reformulação autorizada: nome, paleta, mockups e copy. Estrutura HTML estátic
 - Sem urgência fabricada, testemunhos, números de compradores ou Purchase simulado. Checkout/Pixel permanecem sem dados. Catálogo e bônus ainda em finalização, aviso de apresentação preservado.
 - Sem medição laboratorial de LCP/INP/CLS; não se atribui desempenho numérico. Mockups WebP e lazy loading fora do hero.
 - Publicação no GitHub autorizada explicitamente nesta solicitação.
+
+
+Revisão de composição: Hero com capa plana, kit com tablet e iPhone junto à oferta, páginas internas nos dispositivos e amostras preservadas. Testado em 320/390px: sem overflow; avisos cabem no viewport, condição especial destacada, fechar interrompe sequência, oferta oculta avisos. JavaScript de ambos os scripts passa em node --check. As 20 mensagens são fatos sobre o produto e não compras inventadas.

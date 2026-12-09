@@ -10,3 +10,6 @@
 - assets/colecao.webp: geração exec-8c1b4778-37b4-433f-a527-a6afe5b393e8.png; conteúdo derivado da versão aprovada com rebrand autorizado Semana Leve; composição antiga correspondente como referência quando disponível; inspecionado e integrado.
 
 As capas dos bônus são mockups conceituais de materiais em finalização, não prova de conteúdo concluído. As três páginas internas não foram regeneradas; hashes mantidos. Usuário autorizou preservação da antiga marca discreta nas amostras. Imagens de produto não contêm preços nem CTAs.
+
+
+Revisão: Hero agora usa capa plana assets/capa.webp, sem dispositivos. Oferta recebe assets/oferta-dispositivos.webp, composição gerada exec-fcc3bd39-c07b-4cef-8dc8-7043f1671d32.png, kit de cinco capas com tablet à esquerda e iPhone à direita mostrando páginas internas. Coleção anterior preservada nos bônus; cena de uso preservada no mecanismo.
