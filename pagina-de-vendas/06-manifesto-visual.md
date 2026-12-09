@@ -16,3 +16,6 @@ Revisão: Hero agora usa capa plana assets/capa.webp, sem dispositivos. Oferta r
 
 
 Revisão da Hero: assets/hero-cozinha.webp, cena culinária realista gerada a partir das capas e das três páginas aprovadas; pessoa ilustrativa preparando prato, tablet e duas folhas abertas. Retiradas a coleção geral dos bônus e a foto de estúdio do mecanismo para reduzir repetição; arquivos preservados. Kit com dispositivos permanece na oferta.
+
+
+Revisão simplificada: Hero usa assets/hero-ipad-cozinha.webp, geração exec-999cd6f3-69f7-4934-92a9-a013089fd491.png a partir da foto de cozinha do usuário e página de Macarrão de uma panela. Um único iPad, tábua com ingredientes e panela no preparo; sem livros, folhas ou pratos servidos. Cena em largura total da coluna, bordas retas sem moldura, degradê de máscara nas extremidades superior/inferior para integração ao fundo. Oferta também sem moldura externa em torno da composição.
