@@ -55,6 +55,28 @@ dialog{background:#F0FFF8;border-color:#A6D6C5;box-shadow:0 24px 80px #00231966}
 .purchase-toast .pt-time svg{width:13px;height:13px;stroke:#147562;flex:0 0 auto}
 .purchase-toast .pt-close{flex:0 0 auto;border:0;background:none;color:#41665D;font-size:20px;line-height:1;padding:4px 2px;cursor:pointer}
 @media(prefers-reduced-motion:reduce){.purchase-toast{transition:opacity .2s ease;transform:none}}
+
+/* Oferta: brilho neon viajando ao redor do plano Completo. */
+@property --pta{syntax:'<angle>';inherits:false;initial-value:0deg}
+.plan.complete{box-shadow:0 10px 22px #4a202a12,0 0 22px #22be5a36;animation:pt-breathe 3.2s ease-in-out infinite}
+.plan.complete::before{content:'';position:absolute;inset:-8px;border-radius:30px;padding:3px;pointer-events:none;
+ background:conic-gradient(from var(--pta),
+  transparent 0deg 240deg,
+  #22be5a4d 285deg,
+  #22be5a 330deg,
+  #b4ffd8 348deg,
+  #ffffff 357deg,
+  #22be5a4d 360deg);
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+ -webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude;
+ filter:drop-shadow(0 0 6px #22be5ab3) drop-shadow(0 0 20px #22be5a66);
+ animation:pt-sweep 5.5s linear infinite;z-index:0}
+@keyframes pt-sweep{to{--pta:360deg}}
+@keyframes pt-breathe{0%,100%{box-shadow:0 10px 22px #4a202a12,0 0 18px #22be5a30}50%{box-shadow:0 10px 22px #4a202a12,0 0 38px #22be5a5e}}
+@media(prefers-reduced-motion:reduce){
+ .plan.complete{animation:none}
+ .plan.complete::before{animation:none;background:conic-gradient(from 0deg,#22be5a80,#22be5a24 120deg,#22be5a80 240deg,#22be5a24 360deg);filter:drop-shadow(0 0 8px #22be5a80)}
+}
 </style></head><body>
 <a class="skip" href="#previas">Ver as páginas de amostra</a><div class="site"><main>
 <section class="hero center" id="inicio"><span class="badge"><span>SEMANA LEVE</span><span>170 ALMOÇOS FITNESS</span></span><h1>Quer emagrecer neste verão <span class="hero-question-tail">e vive na correria?</span> <em>Resolva o almoço antes da fome.</em></h1><div class="hero-scene"><img class="hero-visual" src="assets/hero-ipad-cozinha.webp" width="1400" height="1050" fetchpriority="high" alt="Cozinha caseira com iPad mostrando a receita de macarrão, ingredientes cortados e uma panela durante o preparo"></div><p class="lead"><strong>170 almoços fitness com ingredientes ilustrados e preparo passo a passo.</strong> Escolha pelo que já tem na geladeira e acompanhe as etapas. No Completo, os materiais de apoio ajudam a deixar a semana encaminhada.</p><a class="btn" href="#oferta">Quero minha Semana Leve</a><a class="hero-secondary" href="#previas">Quero ver as receitas por dentro</a><p class="micro">Pagamento único · 7 dias de garantia<br>Material digital por e-mail, após a aprovação.</p><ul class="hero-bullets"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Escolha uma receita pelo ingrediente que já tem.</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Confira quantidades e etapas na mesma página.</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>No completo, leve as escolhas para o cardápio e a lista.</span></li></ul></section>
