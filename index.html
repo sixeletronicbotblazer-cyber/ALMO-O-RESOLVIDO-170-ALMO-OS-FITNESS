@@ -41,6 +41,20 @@ dialog{background:#F0FFF8;border-color:#A6D6C5;box-shadow:0 24px 80px #00231966}
 .hero h1>.hero-question-tail{display:inline-block;white-space:nowrap;font-size:1em;line-height:inherit}.surprise-reveal>summary>span:first-child{min-width:0;flex:1;white-space:normal}.surprise-reveal .reveal-plus{flex:0 0 17px;text-align:center}
 
 .surprise-reveal .reveal-plus,.surprise-reveal[open] .reveal-plus{display:grid;place-items:center;flex:0 0 20px;width:20px;height:24px;font-size:0;line-height:1;transform:none}.surprise-reveal .reveal-plus:after{content:'+';font-size:24px;line-height:1}.surprise-reveal[open] .reveal-plus:after{content:'−'}
+
+/* Prova social: notificações de compra. Exemplos ilustrativos; edite a lista
+   ou conecte o webhook do checkout quando houver dados reais. */
+.purchase-toast{position:fixed;left:16px;bottom:max(16px,env(safe-area-inset-bottom));z-index:60;display:flex;gap:12px;align-items:center;width:min(340px,calc(100vw - 32px));padding:13px 14px;border:1px solid #A6D6C5;border-radius:16px;background:#F0FFF8;box-shadow:0 14px 34px #001F1B33;opacity:0;transform:translateY(14px);transition:opacity .3s ease,transform .3s cubic-bezier(.23,1,.32,1);pointer-events:none}
+.purchase-toast.is-visible{opacity:1;transform:none;pointer-events:auto}
+.purchase-toast[hidden]{display:none}
+.purchase-toast .pt-avatar{flex:0 0 42px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#06D6A0;color:#0C4137;font-weight:800;font-size:15px;letter-spacing:.02em}
+.purchase-toast .pt-body{min-width:0;flex:1}
+.purchase-toast .pt-name{font-weight:800;font-size:14px;color:#0C4137;line-height:1.3;margin:0}
+.purchase-toast .pt-action{font-size:13px;color:#103E34;line-height:1.45;margin:3px 0 0}
+.purchase-toast .pt-time{display:flex;align-items:center;gap:5px;font-size:12px;color:#41665D;margin:4px 0 0}
+.purchase-toast .pt-time svg{width:13px;height:13px;stroke:#147562;flex:0 0 auto}
+.purchase-toast .pt-close{flex:0 0 auto;border:0;background:none;color:#41665D;font-size:20px;line-height:1;padding:4px 2px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.purchase-toast{transition:opacity .2s ease;transform:none}}
 </style></head><body>
 <a class="skip" href="#previas">Ver as páginas de amostra</a><div class="site"><main>
 <section class="hero center" id="inicio"><span class="badge"><span>SEMANA LEVE</span><span>170 ALMOÇOS FITNESS</span></span><h1>Quer emagrecer neste verão <span class="hero-question-tail">e vive na correria?</span> <em>Resolva o almoço antes da fome.</em></h1><div class="hero-scene"><img class="hero-visual" src="assets/hero-ipad-cozinha.webp" width="1400" height="1050" fetchpriority="high" alt="Cozinha caseira com iPad mostrando a receita de macarrão, ingredientes cortados e uma panela durante o preparo"></div><p class="lead"><strong>170 almoços fitness com ingredientes ilustrados e preparo passo a passo.</strong> Escolha pelo que já tem na geladeira e acompanhe as etapas. No Completo, os materiais de apoio ajudam a deixar a semana encaminhada.</p><a class="btn" href="#oferta">Quero minha Semana Leve</a><a class="hero-secondary" href="#previas">Quero ver as receitas por dentro</a><p class="micro">Pagamento único · 7 dias de garantia<br>Material digital por e-mail, após a aprovação.</p><ul class="hero-bullets"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Escolha uma receita pelo ingrediente que já tem.</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Confira quantidades e etapas na mesma página.</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>No completo, leve as escolhas para o cardápio e a lista.</span></li></ul></section>
@@ -85,9 +99,9 @@ dialog{background:#F0FFF8;border-color:#A6D6C5;box-shadow:0 24px 80px #00231966}
 </dialog>
 <script>
 // Configure três links próprios e distintos. O upgrade entrega o mesmo Completo.
-const CHECKOUT_BASICO = '';
-const CHECKOUT_COMPLETO = '';
-const CHECKOUT_UPGRADE = '';
+const CHECKOUT_BASICO = 'https://pay.cakto.com.br/yh68zcq';
+const CHECKOUT_COMPLETO = 'https://pay.cakto.com.br/yphzvkv_1435844';
+const CHECKOUT_UPGRADE = 'https://pay.cakto.com.br/3cf37bk';
 // Pode ser definido antes deste script em uma integração de hospedagem.
 const CONFIG = Object.freeze({
  CHECKOUT_BASICO, CHECKOUT_COMPLETO, CHECKOUT_UPGRADE,
@@ -233,4 +247,95 @@ if(!dismissed)schedule(25000);
 })();
 </script><script>
 (()=>{const bonus=document.getElementById('surprise-reveal');let recorded=false;bonus.addEventListener('toggle',()=>{if(bonus.open&&!recorded){recorded=true;if(typeof track==='function')track('surprise_bonus_reveal',{bonus:'plano_1500_kcal',plan:'completo'});}});})();
+</script><script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "zoioldfdql");
+</script>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','900080772936894');
+fbq('track','PageView');
+// Ponte: reencaminha os eventos da página para o pixel Meta.
+// Purchase so deve ser enviado na confirmacao real do provedor de pagamento.
+window.addEventListener('almoco:analytics',function(e){
+ var d=e.detail||{};
+ try{
+  if(d.event==='view_plans'){fbq('track','ViewContent',{content_name:'Semana Leve',content_category:'recipe_book',value:29.90,currency:'BRL'});}
+  else if(d.event==='begin_checkout'){fbq('track','InitiateCheckout',{value:d.value,currency:d.currency||'BRL',content_name:'Semana Leve'});}
+  else if(d.event==='open_upgrade'){fbq('trackCustom','OpenUpgrade',{value:d.value,currency:'BRL'});}
+  else if(d.event==='accept_upgrade'){fbq('trackCustom','AcceptUpgrade',{value:d.value,currency:'BRL'});}
+  else if(d.event==='decline_upgrade'){fbq('trackCustom','DeclineUpgrade',{value:d.value,currency:'BRL'});}
+ }catch(err){}
+});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=900080772936894&ev=PageView&noscript=1" alt=""/></noscript>
+<script>
+(()=>{ 
+// Notificacoes de prova social. Exemplos ilustrativos: edite a lista ou
+// conecte um webhook do checkout para usar compras reais.
+const EXAMPLES=[
+ {n:'Ana Paula',c:'São Paulo/SP',p:'Completo'},
+ {n:'Carlos Eduardo',c:'Belo Horizonte/MG',p:'Básico'},
+ {n:'Juliana',c:'Campinas/SP',p:'Completo'},
+ {n:'Marcos',c:'Rio de Janeiro/RJ',p:'Completo'},
+ {n:'Fernanda',c:'Curitiba/PR',p:'Básico'},
+ {n:'Roberto',c:'Salvador/BA',p:'Completo'},
+ {n:'Camila',c:'Ribeirão Preto/SP',p:'Básico'},
+ {n:'José Carlos',c:'Fortaleza/CE',p:'Completo'},
+ {n:'Luciana',c:'Porto Alegre/RS',p:'Básico'},
+ {n:'Fábio',c:'Recife/PE',p:'Completo'},
+ {n:'Débora',c:'Sorocaba/SP',p:'Completo'},
+ {n:'Rafael',c:'Brasília/DF',p:'Básico'},
+ {n:'Sandra',c:'Uberlândia/MG',p:'Completo'},
+ {n:'Thiago',c:'Belém/PA',p:'Básico'},
+ {n:'Bianca',c:'Londrina/PR',p:'Completo'},
+ {n:'Marcelo',c:'Santos/SP',p:'Básico'},
+ {n:'Elaine',c:'Goiânia/GO',p:'Completo'},
+ {n:'Gustavo',c:'Juiz de Fora/MG',p:'Básico'},
+ {n:'Patrícia',c:'Manaus/AM',p:'Completo'},
+ {n:'Vinícius',c:'Caruaru/PE',p:'Básico'}
+];
+// Acentos aplicados na exibicao (fontes e leitores cuidam do resto).
+const SEQ=EXAMPLES.slice().sort(()=>Math.random()-.5);
+let idx=0,stopped=false,hideT=null,nextT=null;
+const el=document.createElement('aside');
+el.className='purchase-toast';el.hidden=true;el.setAttribute('role','status');el.setAttribute('aria-live','off');
+el.innerHTML='<span class="pt-avatar" aria-hidden="true"></span><div class="pt-body"><p class="pt-name"></p><p class="pt-action"></p><p class="pt-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span></span></p></div><button class="pt-close" type="button" aria-label="Fechar notificação">×</button>';
+document.body.appendChild(el);
+const q=s=>el.querySelector(s);
+const avatar=q('.pt-avatar'),nameEl=q('.pt-name'),actionEl=q('.pt-action'),timeEl=q('.pt-time span');
+function minutesAgo(){const r=Math.random();if(r<.28)return 0;if(r<.55)return 1;return 2+Math.floor(Math.random()*8);}
+function timeLabel(m){if(m===0)return 'agora mesmo';if(m===1)return 'há 1 minuto';return 'há '+m+' minutos';}
+function blocked(){
+ if(stopped||document.hidden)return true;
+ if(document.querySelector('dialog[open]'))return true;
+ const notice=document.getElementById('product-notice');
+ if(notice&&!notice.hidden)return true;
+ return false;
+}
+function hideToast(){el.classList.remove('is-visible');clearTimeout(hideT);setTimeout(()=>{el.hidden=true},320);}
+function schedule(ms){clearTimeout(nextT);nextT=setTimeout(next,ms);}
+function next(){
+ if(idx>=SEQ.length)return;
+ if(blocked()){schedule(9000);return;}
+ const x=SEQ[idx++];const m=minutesAgo();
+ avatar.textContent=x.n.split(' ').map(w=>w[0]).slice(0,2).join('');
+ nameEl.textContent=x.n+' · '+x.c;
+ actionEl.textContent='comprou o pacote '+x.p;
+ timeEl.textContent=timeLabel(m);
+ el.hidden=false;requestAnimationFrame(()=>el.classList.add('is-visible'));
+ if(typeof track==='function')track('social_proof_view',{city:x.c,plan:x.p==='Completo'?'completo':'basico'});
+ hideT=setTimeout(hideToast,7000);
+ schedule(34000+Math.random()*22000);
+}
+q('.pt-close').addEventListener('click',()=>{stopped=true;hideToast();clearTimeout(nextT);if(typeof track==='function')track('social_proof_dismiss');});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)hideToast();});
+for(const d of document.querySelectorAll('dialog')){
+ new MutationObserver(()=>{if(d.open)hideToast();}).observe(d,{attributes:true,attributeFilter:['open']});
+}
+schedule(14000);
+})();
 </script></body></html>
